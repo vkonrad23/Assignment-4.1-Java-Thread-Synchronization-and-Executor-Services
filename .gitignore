@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# IntelliJ / Cursor / VS Code
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Optional local env files
+.env
+.env.*
